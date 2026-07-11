@@ -9,14 +9,14 @@
 
     <body>
         <header id="header">
-            <h1><a href="index.html">My Work</a></h1>
+            <h1 class="site-title"><a href="index.html"><img src="img/logo.svg" alt="テキストテキスト"></a></h1>
             <nav>
                 <ul>
                     <li><a href="#about">About</a></li>
                     <li><a href="#works">Works</a></li>
-                    <li><a href="#about">About</a>News</li>
-                    <li><a href="#about">About</a>Contact</li>
-                    <li><img src="img/icon-instagram.png"></li>
+                    <li><a href="#news">News</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank"><img src="img/icon-instagram.png" alt="instagram"></a></li>
                 </ul>
             </nav>
         </header>
@@ -55,7 +55,7 @@
                     </div>
             </div>
 
-            <div id="News" class="wrapper">
+            <div id="news" class="wrapper">
                 <h2 class="section-title">News</h2>
                 <table>
                     <tr>
@@ -80,8 +80,30 @@
                     </tr>
                 </table>
             </div>
-        
 
+            <div id="contact">
+                <h2 class="section-title">Contact</h2>
+                <form class="form">
+                    <p>
+                        NAME<br>
+                        <input type="text" name="NAME">
+                    </p>
+                      <p>
+                        E-mail<br>
+                        <input type="text" name="E-mail">
+                    </p>
+                    <p>
+                        MESSAGE<br>
+                        <textarea name="MESSAGE"></textarea>
+                    </p>
+                    <input type="submit" value="送信">
+                </form>
+            </div>
         </main>
+            
+            <footer>
+                <p class="copyright">&copy; 2020 My Work</p>
+            </footer>
     </body>
+
 </html>
